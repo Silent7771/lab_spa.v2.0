@@ -1,0 +1,259 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Мыло массажное",
+      "name_en": "Massage Soap",
+      "volume": "110 г",
+      "price": 12,
+      "currency": "₽",
+      "category": "soap",
+      "image": "/images/products/mylo_massazhnoe_110g.jpg",
+      "description": "Массажное мыло ручной работы для ухода за кожей"
+    },
+    {
+      "id": 2,
+      "name": "Маска для волос",
+      "name_en": "Hair Mask",
+      "volume": "150 мл",
+      "price": 17,
+      "currency": "₽",
+      "category": "hair",
+      "image": "/images/products/maska_dlya_volos_150ml.jpg",
+      "description": "Питательная маска для восстановления волос"
+    },
+    {
+      "id": 3,
+      "name": "Спрей для волос",
+      "name_en": "Hair Spray",
+      "volume": "100 мл",
+      "price": 15,
+      "currency": "₽",
+      "category": "hair",
+      "image": "/images/products/sprej_dlya_volos_100ml.jpg",
+      "description": "Спрей для укладки и защиты волос"
+    },
+    {
+      "id": 4,
+      "name": "Твёрдый шампунь",
+      "name_en": "Solid Shampoo",
+      "volume": "30 гр / 60 гр",
+      "price": "16 / 29",
+      "currency": "₽",
+      "category": "hair",
+      "image": "/images/products/tverdyj_shampun_30_60gr.jpg",
+      "description": "Натуральный твёрдый шампунь для всех типов волос",
+      "variants": [
+        {
+          "volume": "30 гр",
+          "price": 16
+        },
+        {
+          "volume": "60 гр",
+          "price": 29
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Тоник для лица",
+      "name_en": "Face Toner",
+      "volume": "120 мл",
+      "price": 19,
+      "currency": "₽",
+      "category": "face",
+      "image": "/images/products/tonik_dlya_litsa_120ml.jpg",
+      "description": "Освежающий тоник для ухода за кожей лица"
+    },
+    {
+      "id": 6,
+      "name": "Скраб в шариках",
+      "name_en": "Scrub Balls",
+      "volume": "100 гр",
+      "price": 9,
+      "currency": "₽",
+      "category": "body",
+      "image": "/images/products/skrab_v_sharikah_100gr.jpg",
+      "description": "Скраб для тела в форме шариков"
+    },
+    {
+      "id": 7,
+      "name": "Масло с мерцанием",
+      "name_en": "Shimmer Oil",
+      "volume": "150 мл",
+      "price": 17,
+      "currency": "₽",
+      "category": "body",
+      "image": "/images/products/maslo_s_mertsaniem_150ml.jpg",
+      "description": "Масло для тела с мерцающим эффектом"
+    },
+    {
+      "id": 8,
+      "name": "Взбитое масло для тела",
+      "name_en": "Whipped Body Butter",
+      "volume": "150 мл",
+      "price": 18,
+      "currency": "₽",
+      "category": "body",
+      "image": "/images/products/vzbitoe_maslo_dlya_tela_150ml.jpg",
+      "description": "Нежное взбитое масло для увлажнения кожи"
+    },
+    {
+      "id": 9,
+      "name": "Твёрдый бальзам",
+      "name_en": "Solid Balm",
+      "volume": "20 гр / 40 гр",
+      "price": "16 / 29",
+      "currency": "₽",
+      "category": "body",
+      "image": "/images/products/tverdyj_balzam_20_40gr.jpg",
+      "description": "Твёрдый бальзам для ухода за кожей",
+      "variants": [
+        {
+          "volume": "20 гр",
+          "price": 16
+        },
+        {
+          "volume": "40 гр",
+          "price": 29
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Бальзам для губ",
+      "name_en": "Lip Balm",
+      "volume": "5 мл",
+      "price": 9,
+      "currency": "₽",
+      "category": "face",
+      "image": "/images/products/balzam_dlya_gub_5ml.jpg",
+      "description": "Питательный бальзам для губ"
+    },
+    {
+      "id": 11,
+      "name": "Бомбочки для ванн",
+      "name_en": "Bath Bombs",
+      "volume": "Малая / Большая / Чаша",
+      "price": "6 / 8 / 12",
+      "currency": "₽",
+      "category": "bath",
+      "image": "/images/products/bombochki_dlya_vann.jpg",
+      "description": "Ароматные бомбочки для расслабляющей ванны",
+      "variants": [
+        {
+          "size": "Малая сфера",
+          "price": 6
+        },
+        {
+          "size": "Большая сфера",
+          "price": 8
+        },
+        {
+          "size": "Чаша",
+          "price": 12
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Пена для ванн",
+      "name_en": "Bath Foam",
+      "volume": "120 мл",
+      "price": 11,
+      "currency": "₽",
+      "category": "bath",
+      "image": "/images/products/pena_dlya_vann_120ml.jpg",
+      "description": "Ароматная пена для ванны"
+    },
+    {
+      "id": 13,
+      "name": "Масло для кутикулы",
+      "name_en": "Cuticle Oil",
+      "volume": "10 мл",
+      "price": 9,
+      "currency": "₽",
+      "category": "nails",
+      "image": "/images/products/maslo_dlya_kutikuly_10ml.jpg",
+      "description": "Питательное масло для ухода за кутикулой"
+    },
+    {
+      "id": 14,
+      "name": "Скраб солевой",
+      "name_en": "Salt Scrub",
+      "volume": "250 мл",
+      "price": 18,
+      "currency": "₽",
+      "category": "body",
+      "image": "/images/products/skrab_solevoj_250ml.jpg",
+      "description": "Солевой скраб для глубокого очищения кожи"
+    },
+    {
+      "id": 15,
+      "name": "Холодное обёртывание",
+      "name_en": "Cold Wrap",
+      "volume": "150 мл",
+      "price": 16,
+      "currency": "₽",
+      "category": "body",
+      "image": "/images/products/holodnoe_obertyivanie_150ml.jpg",
+      "description": "Холодное обёртывание для коррекции фигуры"
+    },
+    {
+      "id": 16,
+      "name": "Мыло с нуля",
+      "name_en": "Handmade Soap",
+      "volume": "110+ гр",
+      "price": 14,
+      "currency": "₽",
+      "category": "soap",
+      "image": "/images/products/mylo_s_nulya_110gr.jpg",
+      "description": "Натуральное мыло ручной работы с нуля"
+    },
+    {
+      "id": 17,
+      "name": "Соль для ванн",
+      "name_en": "Bath Salt",
+      "volume": "300 гр",
+      "price": 7,
+      "currency": "₽",
+      "category": "bath",
+      "image": "/images/products/sol_dlya_vann_300gr.jpg",
+      "description": "Ароматная соль для расслабляющих ванн"
+    },
+    {
+      "id": 18,
+      "name": "Диффузор",
+      "name_en": "Diffuser",
+      "volume": "50 мл / 100 мл",
+      "price": "35 / 50",
+      "currency": "₽",
+      "category": "aroma",
+      "image": "/images/products/diffuzor_50_100ml.jpg",
+      "description": "Ароматический диффузор для дома",
+      "variants": [
+        {
+          "volume": "50 мл",
+          "price": 35
+        },
+        {
+          "volume": "100 мл",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Твёрдая пена для ванн",
+      "name_en": "Solid Bath Foam",
+      "volume": "30 гр",
+      "price": 6,
+      "currency": "₽",
+      "category": "bath",
+      "image": "/images/products/tverdaya_pena_dlya_vann_30gr.jpg",
+      "description": "Твёрдая пена в форме звёздочек для детской ванны"
+    },
+    {
+      "id": 20,
+      "name": "Плитка для бритья",
+      "name_en
